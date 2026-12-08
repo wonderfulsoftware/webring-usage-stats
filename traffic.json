@@ -1,7 +1,7 @@
-{ "2026-12-02": { "total":     6,    "ring":     4,    "external":     2,    "next":     0 }
-, "2026-12-03": { "total":    22,    "ring":    13,    "external":     9,    "next":     1 }
+{ "2026-12-03": { "total":    22,    "ring":    13,    "external":     9,    "next":     1 }
 , "2026-12-04": { "total":     8,    "ring":     8,    "external":     0,    "next":     1 }
 , "2026-12-05": { "total":    13,    "ring":     2,    "external":    11,    "next":     1 }
 , "2026-12-06": { "total":     8,    "ring":     8,    "external":     0,    "next":     0 }
-, "2026-12-07": { "total":     4,    "ring":     0,    "external":     4,    "next":     0 }
+, "2026-12-07": { "total":    14,    "ring":     4,    "external":    10,    "next":     0 }
+, "2026-12-08": { "total":     2,    "ring":     2,    "external":     0,    "next":     0 }
 }
