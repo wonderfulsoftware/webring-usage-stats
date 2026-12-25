@@ -3,5 +3,5 @@
 , "2026-12-22": { "total":    16,    "ring":    10,    "external":     6,    "next":     2 }
 , "2026-12-23": { "total":     1,    "ring":     1,    "external":     0,    "next":     0 }
 , "2026-12-24": { "total":     7,    "ring":     3,    "external":     4,    "next":     0 }
-, "2026-12-25": { "total":     9,    "ring":     0,    "external":     9,    "next":     0 }
+, "2026-12-25": { "total":    31,    "ring":     1,    "external":    30,    "next":     0 }
 }
